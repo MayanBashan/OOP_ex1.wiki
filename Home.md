@@ -2,9 +2,9 @@
 
 ### Overview
 
-This project contains the following classes and methods:
+This project contains the following classes and methods, which represents an undirected and weighted graph:
 
-### WGraph_DS class
+#### WGraph_DS class
     Constructores.
     public node_info getNode(int key);
     public void addNode(int key);
@@ -18,7 +18,7 @@ This project contains the following classes and methods:
     public int getMC();
     public boolean equals(Object o);
 
-### WGraph_Algo class
+#### WGraph_Algo class
     Constructores.
     public void init(weighted_graph g);
     public weighted_graph get_graph();
