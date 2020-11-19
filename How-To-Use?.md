@@ -1,5 +1,3 @@
-# How To Use?
-
 #### Please notice that in addition to classes, the repository contains tests as well so you can run them and by this, understand what the methods are actually doing and how do they work.
 
 ### Steps:
