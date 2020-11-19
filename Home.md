@@ -18,7 +18,7 @@ This project contains the following classes and methods:
     public int getMC();
     public boolean equals(Object o);
 
-### WGraph_Algo
+### WGraph_Algo calss
     public void init(weighted_graph g);
     public weighted_graph get_graph();
     public weighted_graph copy();
