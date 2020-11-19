@@ -1,6 +1,6 @@
 #### Please notice that in addition to classes, the repository contains tests as well so you can run them and by this, understand what the methods are actually doing and how do they work.
 
-### Steps:
+#### Steps:
 1) First - if you still haven't read the README file, please do - it will give you a general perspective of what this project is about
 2) Second - ensure you have a GitHub user and an environment to work on, and please pull the project, so you can run in by 
   yourself.<br />
