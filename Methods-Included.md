@@ -1,5 +1,5 @@
 #### WGraph_DS class
-    Constructores.
+    Constructors.
     public node_info getNode(int key);
     public void addNode(int key);
     public void connect(int node1, int node2, double w);
@@ -13,7 +13,7 @@
     public boolean equals(Object o);
 
 #### WGraph_Algo class
-    Constructores.
+    Constructors.
     public void init(weighted_graph g);
     public weighted_graph get_graph();
     public weighted_graph copy();
