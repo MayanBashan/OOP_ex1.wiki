@@ -7,5 +7,5 @@
   If this is your first time using someone else project - please press on the following link, which will get you all instructions 
   of how to do so:<br />
   https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository
-3) After doing 2 first steps - you are ready 
+3) After doing the 2 first steps - you can read the explanation attached to each class and method, run the tests, and start how the Dijkstra algorithm is used in the methods.
 
